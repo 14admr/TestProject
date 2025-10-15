@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+.python-version
+
+# Environment files
+.env
+.env.*
+
+# Type checker / linters
+.mypy_cache/
+.pytype/
+.pyre/
+.ruff_cache/
+
+# Coverage / test artifacts
+.coverage*
+htmlcov/
+.coverage
+.tox/
+.pytest_cache/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Robot Framework outputs (keep the source tests, ignore generated artifacts)
+Output/
+output.xml
+report.html
+log.html
+report-*.html
+log-*.html
+*.robot.xml
+junit*.xml
+
+# Logs and temp files
+*.log
+*.tmp
+~$*
+*.swp
+*.swo
